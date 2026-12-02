@@ -45,6 +45,7 @@
 .upg span{flex:1}.upg small{display:block;font-size:.8rem;letter-spacing:.06em;color:var(--brand);margin-top:3px}
 .upg b{font-family:'Cormorant Garamond','Cormorant Fallback',Georgia,serif;font-weight:500;font-size:1.4rem;white-space:nowrap}
 .pg-note{text-align:center;color:var(--mute);margin:1.6em auto 0;max-width:600px;line-height:1.75}.pg-note a{color:inherit}
+.pg-album{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,5vw,80px);align-items:center}.pg-album .ph{aspect-ratio:3/2}.pg-album h2{font-size:clamp(2rem,3.6vw,3rem);font-weight:300;margin:0 0 .5em}.pg-album p{line-height:1.8;max-width:480px}
 .pg-rev{background:var(--card);padding:clamp(64px,9vw,120px) 0;margin-top:clamp(64px,9vw,128px)}
 .pg-stat{text-align:center;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--brand);margin:0}
 .pg-quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,64px);margin-top:clamp(36px,5vw,56px)}
@@ -56,7 +57,7 @@
 .pg-steps b{display:block;font-family:'Cormorant Garamond','Cormorant Fallback',Georgia,serif;font-weight:300;font-size:2.6rem;color:var(--brand);line-height:1}
 .pg-steps h3{font-size:1.5rem;font-weight:400;margin:.4em 0 .3em}.pg-steps p{margin:0;color:var(--mute);line-height:1.7}
 .pg-cta{margin-top:clamp(64px,9vw,128px)}
-@media (max-width:900px){.pg-letter{grid-template-columns:1fr}.pg-letter .ph{aspect-ratio:4/5;max-width:520px}.pg-cols,.pg-incl,.pg-quotes,.pg-steps{grid-template-columns:1fr}.pg-col{max-width:520px;margin:0 auto;width:100%}.pg-full .ph{aspect-ratio:3/2}}
+@media (max-width:900px){.pg-letter,.pg-album{grid-template-columns:1fr}.pg-letter .ph{aspect-ratio:4/5;max-width:520px}.pg-cols,.pg-incl,.pg-quotes,.pg-steps{grid-template-columns:1fr}.pg-col{max-width:520px;margin:0 auto;width:100%}.pg-full .ph{aspect-ratio:3/2}}
 @media (max-width:640px){.pg-trio{grid-template-columns:1fr 1fr}.pg-trio .ph:last-child{grid-column:span 2;aspect-ratio:3/2}.pg-gal{grid-template-columns:1fr 1fr}.pg-gal .ph:last-child{display:none}}
 </style>
 </head>
@@ -117,17 +118,16 @@
 
 <section class="wrap pg-sec pg-full"><figure class="ph pg-church" style="aspect-ratio:16/9"><img src="/assets/pricing/bride-and-groom-in-the-cathedral-aisle-2000.webp" srcset="/assets/pricing/bride-and-groom-in-the-cathedral-aisle-1000.webp 1000w, /assets/pricing/bride-and-groom-in-the-cathedral-aisle-2000.webp 2000w" sizes="100vw" width="2000" height="1334" alt="A bride and groom holding hands in the aisle of an ornate church" loading="lazy" decoding="async"></figure></section>
 
-<section class="wrap pg-sec" id="albums">
-  <div class="pg-head"><p class="kicker">Albums and add-ons</p><h2>Make it yours</h2><p>Your included album has 40 images, or 50 with any upgrade. Albums and prints can be built into your collection or added after your wedding.</p></div>
-  <ul class="upg">
-    <li><span>Upgrade from 8x8 to 10x10</span><b>$400</b></li>
-    <li><span>Leather or velvet cover</span><b>$400</b></li>
-    <li><span>Handwritten cover</span><b>$350</b></li>
-    <li><span>Extra 10 images <small>buy 2, get the 3rd free</small></span><b>$300</b></li>
-    <li><span>8x8 parent albums</span><b>$900</b></li>
-  </ul>
-  <p class="pg-note">Film photography and wedding video can also be added to any collection. You can browse every cover color, foil and font on the <a href="/albums/">album page</a>.</p>
-</section>
+<section class="wrap pg-sec" id="albums"><div class="pg-album">
+  <figure class="ph"><img src="/assets/pricing/navy-and-natural-linen-wedding-albums-1400.webp" srcset="/assets/pricing/navy-and-natural-linen-wedding-albums-800.webp 800w, /assets/pricing/navy-and-natural-linen-wedding-albums-1400.webp 1400w" sizes="(max-width:900px) 92vw, 55vw" width="1400" height="933" alt="A navy linen album and a natural linen album with the couples’ names in foil, on a wood table" loading="lazy" decoding="async"></figure>
+  <div>
+    <p class="kicker">Heirloom albums</p>
+    <h2>Made to be held.</h2>
+    <p>I design every album myself, and each one is handmade in the United States, with a cover we create together. Albums and prints can be built into your collection or added after your wedding.</p>
+    <p>Film photography and wedding video can also be added to any collection.</p>
+    <div class="cta-row"><a class="btn" href="/albums/">See album covers and upgrades</a></div>
+  </div>
+</div></section>
 
 <section class="pg-rev"><div class="wrap">
   <p class="pg-stat">5.0 on The Knot · 140 reviews · Best of Weddings Hall of Fame</p>

@@ -12,6 +12,9 @@ const STORY = {
   unionTrust: '/stories/gianna-simon-union-trust-philadelphia-wedding/',
   oceanCity: '/stories/branon-celeste-ocean-city-nj-engagement/',
   capeMay: '/stories/mason-morgan-congress-hall-cape-may-engagement/',
+  eagleOaks: '/stories/caroline-thomas-eagle-oaks-country-club-wedding/',
+  perona: '/stories/justin-ashley-perona-farms-wedding/',
+  accc: '/stories/lauren-michael-atlantic-city-country-club-wedding/',
 };
 const ENG = '/guides/engagement-session-locations-south-jersey-jersey-shore/';
 const CHOOSE = '/guides/choosing-a-wedding-photographer-south-jersey-philadelphia/';
@@ -43,12 +46,16 @@ const EXACT = {
   'michelle-ken-union-trust-wedding': STORY.unionTrust,
   'ocean-city-engagement-lillian-michael': STORY.oceanCity,
   'cape-may-engagement-tara-matthew': STORY.capeMay,
+  'eagle-oaks-country-club-wedding': STORY.eagleOaks,
+  'perona-farms-wedding-jessica-zack': STORY.perona, 'rustic-barn-wedding-sara-john': STORY.perona,
+  'atlantic-city-country-club-megan-rob': STORY.accc,
+  'utah-covid-wedding-sariah-jeff': S,
 };
 
 const NEW_SECTIONS = new Set(['maternity', 'assets', 'stories', 'guides', 'contact', 'faq', 'investment', 'locations', 'venues', 'functions']);
 
 // Services and pages that no longer exist: leave these as "not found"
-const GONE = /lifestyle|family|newborn|maternity|boudoir|utah|salt-lake|red-rock|spring-sale|^chase$|stinsman|test-post|sarahs-portfolio|^tag$|^wp-|^feed$/;
+const GONE = /lifestyle|family|newborn|maternity|boudoir|utah|salt-lake|red-rock|spring-sale|^chase$|stinsman|test-post|sarahs-portfolio|^wp-|^feed$/;
 // WordPress photo pages (one per uploaded photo): leave as "not found"
 const PHOTO_PAGE = /jpg_\d|_o$|_k(-\d+)?$|^\d{8,}|^twisted-oaks-studio-.*\d+$|^jay_cassario_twisted_oaks|^[a-z]{0,4}\d{3,}/;
 
@@ -64,7 +71,8 @@ function oldSiteTarget(path) {
   if (!segs.length) return '/';
   const slug = decodeURIComponent(segs[0]).toLowerCase();
   if (NEW_SECTIONS.has(slug) || /\.[a-z0-9]{2,5}$/.test(path)) return null; // new-site areas and files
-  if (slug === 'category') return S;
+  if (slug === 'category' || slug === 'tag') return S; // old category and tag lists
+  if (/year-in-review|best-of|looking-back/.test(slug)) return S; // yearly highlight posts
   if (EXACT[slug]) return EXACT[slug];
   if (slug.includes('maternity')) return '/maternity/';
   if (GONE.test(slug) || PHOTO_PAGE.test(slug)) return null;
